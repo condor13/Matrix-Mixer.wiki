@@ -12,3 +12,14 @@ LED`s for input clipping.
 – MDF wood, BLACK
 
 BOM
+
+Resistors:
+-
+Caps:
+-
+IC`s:
+-
+Diodes:
+-
+Hardware:
+-
