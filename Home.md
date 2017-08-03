@@ -6,10 +6,10 @@ LED`s for input clipping.
 
 ![](https://image.ibb.co/nfi6XF/20293023_1579405818770982_2282145170690074079_n.jpg)
 
-– Current needs: +12V: N/A mA, -12V: N/A mA
-– Width: - HP
-– Depth: - mm (inc power connector)
-– MDF wood, BLACK
+        – Current needs: +12V: N/A mA, -12V: N/A mA
+        – Width: - HP
+        – Depth: - mm (inc power connector)
+        – MDF wood, BLACK
 
 BOM
 
