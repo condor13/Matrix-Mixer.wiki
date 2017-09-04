@@ -4,7 +4,7 @@ witch is six multiplied by the number of outputs witch is six so (complex math) 
 It outputs mono, converts synth level signals to pro line level (+4dBu).
 LED`s for input clipping.
 
-![](https://image.ibb.co/nfi6XF/20293023_1579405818770982_2282145170690074079_n.jpg)
+![](https://raw.githubusercontent.com/condor13/Matrix-Mixer/master/PCB-MATRIX%20MIXER/GRB.png_Combined_Top.png)
 
         – Current needs: +12V: N/A mA, -12V: N/A mA
         – Width: - HP
