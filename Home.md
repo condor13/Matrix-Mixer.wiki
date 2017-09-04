@@ -5,6 +5,7 @@ It outputs mono, converts synth level signals to pro line level (+4dBu).
 LED`s for input clipping.
 
 ![](https://raw.githubusercontent.com/condor13/Matrix-Mixer/master/PCB-MATRIX%20MIXER/GRB.png_Combined_Top.png)
+![](https://raw.githubusercontent.com/condor13/Matrix-Mixer/master/PCB-MATRIX%20MIXER/GRB.png_Combined_Bottom.png)
 
         – Current needs: +12V: N/A mA, -12V: N/A mA
         – Width: - HP
